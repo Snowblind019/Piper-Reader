@@ -1,0 +1,6 @@
+piper-tts>=1.3
+onnx
+PySide6>=6.5
+numpy
+sounddevice
+jeepney; sys_platform == "linux"

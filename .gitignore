@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Voice files (the app downloads them on first run)
+voices/
+*.onnx
+*.onnx.json
+
+# Editors and local tools
+.idea/
+.vscode/
+.claude/
+.mcp.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
